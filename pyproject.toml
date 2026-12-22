@@ -10,7 +10,7 @@ keywords = ["data generation", "toy data", "all-relevant feature selection", "ma
 
 [tool.poetry.dependencies]
 python = "^3.9"
-numpy = "^1.21.0"
+numpy = ">=1.21.0"
 scikit-learn = "^1.0.0"
 
 [tool.poetry.group.dev.dependencies]
